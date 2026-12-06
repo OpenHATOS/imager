@@ -1,0 +1,26 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Packaging output
+/dist/
+*.deb
+*.rpm
+*.AppImage
+*.flatpak
+
+# Downloaded or test images
+*.img
+*.img.xz
+*.img.gz
+
+# Secrets: never commit signing keys
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
